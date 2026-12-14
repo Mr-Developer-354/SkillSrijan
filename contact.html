@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Skill Srijan</title>
+  <meta name="description" content="Contact Skill Srijan for robotics training, PCB design, workshops, kits and services. Send an enquiry for students, schools and colleges.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="container">
+    <p class="crumbs"><a href="index.html">Home</a> / Contact</p>
+    <p class="eyebrow">Get in touch</p>
+    <h1>Let's build something</h1>
+    <p class="lead" data-contact-intro></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <ul class="contact-list">
+        <li><svg><use href="assets/icons.svg#i-mail"/></svg><div><span>Email</span><a data-email href="mailto:hello@example.com"></a></div></li>
+        <li><svg><use href="assets/icons.svg#i-phone"/></svg><div><span>Phone</span><a data-phone href="tel:+910000000000"></a></div></li>
+        <li><svg><use href="assets/icons.svg#i-pin"/></svg><div><span>Address</span><p data-address></p></div></li>
+      </ul>
+
+      <h3>Follow us</h3>
+      <div class="social" data-social aria-label="Social links"></div>
+
+      <div class="card" style="margin-top:2rem">
+        <h3>For colleges &amp; schools</h3>
+        <p class="muted">Workshops, kits, offers and bulk pricing. Choose <strong>School / College</strong> in the form and we will send the current scheme sheet.</p>
+      </div>
+    </div>
+
+    <form class="contact-form card reveal" id="contact-form" novalidate data-endpoint="">
+      <div class="seg" role="tablist" aria-label="Who are you?">
+        <button type="button" role="tab" aria-selected="true" class="seg-btn is-on" data-who="Student">Student</button>
+        <button type="button" role="tab" aria-selected="false" class="seg-btn" data-who="School / College">School / College</button>
+      </div>
+      <div class="row">
+        <label>Full name<input name="name" type="text" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <div class="row">
+        <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+        <label>State<select name="state" required></select></label>
+      </div>
+      <label>Interested in<select name="interest"></select></label>
+      <label>Message<textarea name="message" rows="4" placeholder="Project title, class, or what you want to build"></textarea></label>
+      <input type="hidden" name="who" value="Student">
+      <button class="btn btn-primary btn-block" type="submit">Send enquiry <svg><use href="assets/icons.svg#i-arrow"/></svg></button>
+      <p class="form-note" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/js/content.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

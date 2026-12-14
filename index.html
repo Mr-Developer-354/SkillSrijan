@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skill Srijan | Robotics, PCB Design &amp; Skill Training</title>
+  <meta name="description" content="Skill Srijan: robotics training, PCB design, workshops, project kits and technical services for schools, colleges and students.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true">
+    <span class="glow glow-a"></span>
+    <span class="glow glow-b"></span>
+    <div class="circuit"></div>
+  </div>
+
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="dot"></span> <span data-bind="home.eyebrow">Robotics · PCB Design · Skill Training</span></p>
+      <h1><span data-bind="home.headline">Build it.</span> <span class="grad" data-bind="home.headlineAccent">Learn it.</span> <span data-bind="home.headlineEnd">Own your future.</span></h1>
+      <p class="lead" data-bind="home.lead"></p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" data-bind="home.primaryCta.label" data-bind-href="home.primaryCta.href" href="skill-clubs.html"></a>
+        <a class="btn btn-ghost" data-bind="home.secondaryCta.label" data-bind-href="home.secondaryCta.href" href="contact.html"></a>
+      </div>
+      <ul class="hero-stats" data-list="home.stats" data-template="homeStats" aria-label="Highlights"></ul>
+    </div>
+
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="bot-card">
+        <svg class="bot-art" viewBox="0 0 320 320">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#37d6ff"/><stop offset="1" stop-color="#8b6cff"/>
+            </linearGradient>
+          </defs>
+          <g fill="none" stroke="url(#g1)" stroke-width="2" opacity=".5">
+            <circle cx="160" cy="160" r="140" stroke-dasharray="4 8"/>
+            <circle cx="160" cy="160" r="110"/>
+          </g>
+          <g class="orbit"><circle cx="160" cy="20" r="6" fill="#ffb547"/></g>
+          <rect x="95" y="110" width="130" height="110" rx="22" fill="#0f1830" stroke="url(#g1)" stroke-width="3"/>
+          <circle cx="130" cy="150" r="13" fill="#37d6ff" class="eye"/>
+          <circle cx="190" cy="150" r="13" fill="#37d6ff" class="eye"/>
+          <path d="M132 185 q28 14 56 0" stroke="#ffb547" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <line x1="160" y1="110" x2="160" y2="82" stroke="#37d6ff" stroke-width="3"/>
+          <circle cx="160" cy="76" r="7" fill="#ffb547" class="blink"/>
+          <rect x="60" y="150" width="28" height="60" rx="10" fill="#0f1830" stroke="url(#g1)" stroke-width="2"/>
+          <rect x="232" y="150" width="28" height="60" rx="10" fill="#0f1830" stroke="url(#g1)" stroke-width="2"/>
+          <rect x="120" y="230" width="22" height="50" rx="8" fill="#0f1830" stroke="url(#g1)" stroke-width="2"/>
+          <rect x="178" y="230" width="22" height="50" rx="8" fill="#0f1830" stroke="url(#g1)" stroke-width="2"/>
+        </svg>
+        <div class="float-tag tag-1"><svg><use href="assets/icons.svg#i-bolt"/></svg> Arduino &amp; Embedded</div>
+        <div class="float-tag tag-2"><svg><use href="assets/icons.svg#i-pcb"/></svg> PCB Design</div>
+        <div class="float-tag tag-3"><svg><use href="assets/icons.svg#i-bot"/></svg> Robotics</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track"></div>
+  </div>
+</section>
+
+<!-- ABOUT TEASER -->
+<section class="section" id="about">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">Who we are</p>
+      <h2>Our aim, our motto, our vision</h2>
+    </header>
+    <div class="trio">
+      <article class="card pillar reveal">
+        <div class="icon-tile"><svg><use href="assets/icons.svg#i-target"/></svg></div>
+        <h3>Aim</h3>
+        <p data-aim></p>
+      </article>
+      <article class="card pillar reveal">
+        <div class="icon-tile"><svg><use href="assets/icons.svg#i-bolt"/></svg></div>
+        <h3>Motto</h3>
+        <p class="motto" data-motto></p>
+      </article>
+      <article class="card pillar reveal">
+        <div class="icon-tile"><svg><use href="assets/icons.svg#i-eye"/></svg></div>
+        <h3>Vision</h3>
+        <p data-vision></p>
+      </article>
+    </div>
+    <div class="center reveal">
+      <a class="btn btn-ghost" href="company.html">Read our story <svg><use href="assets/icons.svg#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- SKILL CLUBS (featured) -->
+<section class="section section-alt" id="clubs">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">Learn</p>
+      <h2>Skill Clubs</h2>
+      <p class="muted">Pick a track, see the projects and enquire today.</p>
+    </header>
+    <div class="cards-3" data-list="clubs" data-limit="3"></div>
+    <div class="center reveal" style="margin-top:2.5rem">
+      <a class="btn btn-ghost" href="skill-clubs.html">See all skill clubs <svg><use href="assets/icons.svg#i-arrow"/></svg></a>
+    </div>
+
+    <div class="offer-banner reveal">
+      <div>
+        <p class="eyebrow" data-offer-eyebrow></p>
+        <h3 data-offer-title></h3>
+        <p class="muted" data-offer-text></p>
+      </div>
+      <div class="offer-actions">
+        <a class="btn btn-primary" href="contact.html">Get the offer <svg><use href="assets/icons.svg#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS (featured) -->
+<section class="section" id="products">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">Shop &amp; build</p>
+      <h2>Kits, modules &amp; parts</h2>
+      <p class="muted">Ready-to-build kits for school, minor and major projects.</p>
+    </header>
+    <div class="cards-3 products" data-list="products" data-limit="3"></div>
+    <div class="center reveal" style="margin-top:2.5rem">
+      <a class="btn btn-ghost" href="products.html">Browse all products <svg><use href="assets/icons.svg#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES (featured) -->
+<section class="section section-alt" id="services">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">Services &amp; trades</p>
+      <h2>What we deliver beyond training</h2>
+    </header>
+    <div class="services" data-list="services" data-limit="3"></div>
+    <div class="center reveal" style="margin-top:2.5rem">
+      <a class="btn btn-ghost" href="services.html">All services <svg><use href="assets/icons.svg#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT CTA -->
+<section class="section" id="contact-cta">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <p class="eyebrow">Ready when you are</p>
+        <h2>Let's build something together</h2>
+        <p class="muted">Students, schools and colleges: tell us what you want to build and we will suggest the right track.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="contact.html">Send an enquiry <svg><use href="assets/icons.svg#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" data-email href="mailto:hello@example.com"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/js/content.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
